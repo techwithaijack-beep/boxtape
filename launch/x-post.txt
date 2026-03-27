@@ -1,0 +1,15 @@
+I thought the next breakout OCR repo would be another parser.
+
+Weird finding from a real LiteParse experiment: once a page has boxes, you can turn a PDF region into reusable selector code.
+
+Built Boxtape today:
+- LiteParse / Tesseract boxes in
+- Playwright-style selector recipes out
+- useful for doc agents, tests, and automations
+
+First bug: “Executive Summary” was split across multiple OCR boxes, so naive lookup died instantly.
+That’s the point.
+The hard part is no longer extraction. It’s developer ergonomics over messy geometry.
+
+GitHub: https://github.com/techwithaijack-beep/boxtape
+#OCR #DocumentAI #VLM
